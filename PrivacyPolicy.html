@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Temperature Converter</title>
+    <!-- Import Google Fonts: Quicksand for that rounded app look -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Import FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        glassDark: '#0d0a1a',    /* Main Background - Deepest Purple/Black */
+                        glassCard: '#1a142e',    /* Card Background */
+                        glassBorder: '#2d224f',  /* Border color */
+                        neonPurple: '#a855f7',   /* Bright Purple Text */
+                        neonPink: '#d946ef',     /* Secondary Accent */
+                        textMain: '#e9d5ff',     /* Light Lavender text */
+                    },
+                    fontFamily: {
+                        sans: ['Quicksand', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(168, 85, 247, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0d0a1a;
+            /* Subtle purple gradient at the top to match the app feel */
+            background-image: radial-gradient(circle at 50% 0%, #2d1b4e 0%, #0d0a1a 70%);
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d224f;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a855f7;
+        }
+    </style>
+</head>
+<body class="text-textMain font-sans min-h-screen p-4 md:p-8 flex flex-col items-center">
+
+    <div class="max-w-2xl w-full space-y-8">
+
+        <!-- Header Section -->
+        <div class="text-center space-y-2 mt-4">
+            <div class="inline-flex items-center justify-center p-4 rounded-full bg-glassCard border border-glassBorder shadow-glow mb-2">
+                <i class="fas fa-temperature-high text-4xl text-neonPurple"></i>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-bold text-neonPurple drop-shadow-md">
+                Temperature Converter
+            </h1>
+            <p class="text-sm text-neonPink tracking-wider opacity-80">Purple Glassy Edition</p>
+        </div>
+
+        <!-- Last Updated -->
+        <div class="text-center text-xs text-gray-500">
+            Last Updated: November 29, 2025
+        </div>
+
+        <!-- Privacy Content Wrapper -->
+        <div class="space-y-6">
+
+            <!-- 1. Introduction -->
+            <div class="bg-glassCard rounded-2xl p-6 border border-glassBorder shadow-lg relative overflow-hidden group hover:border-neonPurple transition duration-300">
+                <!-- Decorative Icon (Crystal Ball from app) -->
+                <div class="absolute -right-4 -top-4 text-glassBorder opacity-20 text-8xl rotate-12 group-hover:text-neonPurple transition duration-500">
+                    <i class="fas fa-globe"></i>
+                </div>
+
+                <h2 class="text-xl font-bold text-neonPurple mb-4 flex items-center gap-3">
+                    <span class="bg-glassDark p-2 rounded-lg border border-glassBorder text-sm">
+                        <i class="fas fa-shield-alt"></i>
+                    </span>
+                    Privacy Policy
+                </h2>
+                <p class="text-gray-300 leading-relaxed text-sm md:text-base relative z-10">
+                    Welcome to the <strong>Temperature Converter</strong> app. We value your trust and privacy. This policy confirms that this application is a standalone utility tool that operates entirely on your device without collecting any personal data.
+                </p>
+            </div>
+
+            <!-- 2. Zero Data Collection -->
+            <div class="bg-glassCard rounded-2xl p-6 border border-glassBorder shadow-lg relative overflow-hidden group hover:border-neonPurple transition duration-300">
+                <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-3">
+                    <span class="bg-glassDark p-2 rounded-lg border border-glassBorder text-sm text-neonPink">
+                        <i class="fas fa-database"></i>
+                    </span>
+                    No Data Collection
+                </h2>
+                <ul class="space-y-4 text-gray-300 text-sm md:text-base">
+                    <li class="flex items-start gap-3 bg-glassDark p-3 rounded-xl border border-glassBorder/50">
+                        <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                        <span><strong>No Personal Info:</strong> We do not ask for or store your name, email, location, or contacts.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-glassDark p-3 rounded-xl border border-glassBorder/50">
+                        <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                        <span><strong>Local Calculation:</strong> All conversions (Celsius, Fahrenheit, Kelvin) happen instantly on your phone's processor. No data is sent to the cloud.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 3. Permissions -->
+            <div class="bg-glassCard rounded-2xl p-6 border border-glassBorder shadow-lg">
+                <h2 class="text-xl font-bold text-neonPurple mb-4 flex items-center gap-3">
+                    <span class="bg-glassDark p-2 rounded-lg border border-glassBorder text-sm">
+                        <i class="fas fa-lock"></i>
+                    </span>
+                    Permissions
+                </h2>
+                <p class="text-gray-300 text-sm md:text-base mb-4">
+                    This app is designed to be lightweight and secure. It does <strong>not</strong> require dangerous permissions:
+                </p>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="bg-glassDark p-3 rounded-lg text-center border border-glassBorder text-xs text-gray-400">
+                        <i class="fas fa-ban text-red-400 block mb-1 text-lg"></i> No Internet
+                    </div>
+                    <div class="bg-glassDark p-3 rounded-lg text-center border border-glassBorder text-xs text-gray-400">
+                        <i class="fas fa-ban text-red-400 block mb-1 text-lg"></i> No Location
+                    </div>
+                    <div class="bg-glassDark p-3 rounded-lg text-center border border-glassBorder text-xs text-gray-400">
+                        <i class="fas fa-ban text-red-400 block mb-1 text-lg"></i> No Camera
+                    </div>
+                    <div class="bg-glassDark p-3 rounded-lg text-center border border-glassBorder text-xs text-gray-400">
+                        <i class="fas fa-ban text-red-400 block mb-1 text-lg"></i> No Storage
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Utility Disclaimer -->
+            <div class="bg-glassCard rounded-2xl p-6 border border-glassBorder shadow-lg relative overflow-hidden">
+                <!-- Decorative Icon (Heart/Chart from app) -->
+                <div class="absolute -right-6 -bottom-6 text-glassBorder opacity-20 text-8xl">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+
+                <h2 class="text-xl font-bold text-neonPink mb-4 flex items-center gap-3">
+                    <span class="bg-glassDark p-2 rounded-lg border border-glassBorder text-sm">
+                        <i class="fas fa-info-circle"></i>
+                    </span>
+                    Utility Disclaimer
+                </h2>
+                <p class="text-gray-300 text-sm md:text-base text-justify relative z-10">
+                    This application is a <strong>scientific utility tool</strong> intended for educational and general use. While we strive for mathematical precision in all conversions (e.g., Kelvin = Celsius + 273.15), the developers are not liable for any critical errors in professional or industrial settings.
+                </p>
+            </div>
+
+            <!-- 5. Contact Button -->
+            <div class="text-center pt-8 pb-12">
+                <p class="text-gray-500 text-sm mb-4">Questions or Feedback?</p>
+                <a href="mailto:raghadmnaizel@gmail.com" class="group relative inline-flex items-center justify-center px-8 py-3 font-bold text-white transition-all duration-200 bg-glassCard border border-neonPurple rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-neonPurple hover:bg-neonPurple hover:shadow-[0_0_20px_rgba(168,85,247,0.5)]">
+                    <span class="mr-2 text-xl group-hover:rotate-12 transition-transform">
+                        <i class="fas fa-envelope"></i>
+                    </span>
+                    Contact Developer
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
